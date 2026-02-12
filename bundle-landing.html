@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ערכת הסוחר המקצועי 2026 | Naira</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #F5B8C4;
+    --pink-light: #FDE8EC;
+    --pink-dark: #E8899A;
+    --mint: #A8D8C8;
+    --mint-light: #D4EFE6;
+    --mint-dark: #7BC4AD;
+    --gold: #C8A84E;
+    --gold-light: #E8D48E;
+    --gold-dark: #A88A2E;
+    --cream: #FDF8F4;
+    --dark: #2A2A2A;
+    --text: #3D3D3D;
+    --text-light: #6B6B6B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Heebo', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--pink-light);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -30%;
+    width: 80vw;
+    height: 80vw;
+    border-radius: 50%;
+    background: var(--pink);
+    opacity: 0.15;
+    animation: float 20s ease-in-out infinite;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40%;
+    left: -20%;
+    width: 60vw;
+    height: 60vw;
+    border-radius: 50%;
+    background: var(--mint);
+    opacity: 0.2;
+    animation: float 25s ease-in-out infinite reverse;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(30px, -30px) scale(1.05); }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 900px;
+    animation: fadeUp 1s ease-out;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 6px 24px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    animation: fadeUp 1s ease-out 0.2s both;
+  }
+
+  .hero h1 {
+    font-family: 'Rubik', sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    animation: fadeUp 1s ease-out 0.3s both;
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: var(--text-light);
+    margin-bottom: 40px;
+    font-weight: 300;
+    animation: fadeUp 1s ease-out 0.4s both;
+  }
+
+  .hero-cta {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 16px 48px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: fadeUp 1s ease-out 0.5s both;
+    box-shadow: 0 4px 20px rgba(200, 168, 78, 0.3);
+  }
+
+  .hero-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(200, 168, 78, 0.4);
+    background: var(--gold-light);
+  }
+
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    animation: fadeUp 1s ease-out 0.6s both;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: 'Rubik', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 4px;
+  }
+
+  /* WHAT'S INSIDE */
+  .section {
+    padding: 100px 20px;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .section-tag {
+    display: inline-block;
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    padding: 4px 18px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'Rubik', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+  }
+
+  .section-desc {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* PRODUCT CARDS */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .product-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+    position: relative;
+  }
+
+  .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  }
+
+  .card-icon {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    position: relative;
+  }
+
+  .card-icon.pink-bg { background: var(--pink-light); }
+  .card-icon.mint-bg { background: var(--mint-light); }
+  .card-icon.gold-bg { background: rgba(200,168,78,0.12); }
+
+  .card-body {
+    padding: 28px;
+  }
+
+  .card-title {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--dark);
+  }
+
+  .card-desc {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 16px;
+    line-height: 1.8;
+  }
+
+  .card-tag {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .tag-pdf { background: var(--pink-light); color: var(--pink-dark); }
+  .tag-app { background: var(--mint-light); color: var(--mint-dark); }
+  .tag-digital { background: rgba(200,168,78,0.15); color: var(--gold-dark); }
+
+  /* FEATURES */
+  .features-section {
+    background: var(--mint-light);
+    padding: 100px 20px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .feature-item {
+    text-align: center;
+    padding: 30px;
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+  }
+
+  .feature-title {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 8px;
+  }
+
+  .feature-desc {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.7;
+  }
+
+  /* PRICING */
+  .pricing-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: var(--cream);
+  }
+
+  .price-card {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 24px;
+    padding: 50px 40px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .price-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--pink);
+  }
+
+  .price-label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-bottom: 10px;
+  }
+
+  .price-amount {
+    font-family: 'Rubik', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 5px;
+  }
+
+  .price-original {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    text-decoration: line-through;
+    margin-bottom: 30px;
+  }
+
+  .price-includes {
+    text-align: right;
+    margin-bottom: 30px;
+  }
+
+  .price-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.95rem;
+  }
+
+  .price-item:last-child { border-bottom: none; }
+
+  .check-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--mint-light);
+    color: var(--mint-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  .buy-btn {
+    display: block;
+    width: 100%;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 18px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: 'Heebo', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(200,168,78,0.3);
+  }
+
+  .buy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(200,168,78,0.4);
+    background: var(--gold-light);
+  }
+
+  .guarantee {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+  }
+
+  /* PREVIEW SECTION */
+  .preview-section {
+    padding: 80px 20px;
+    background: #fff;
+  }
+
+  .preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .preview-box {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .preview-emoji {
+    font-size: 3rem;
+    margin-bottom: 12px;
+  }
+
+  .preview-title {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+  }
+
+  .preview-link {
+    display: inline-block;
+    color: var(--gold-dark);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .preview-link:hover {
+    color: var(--gold);
+    border-color: var(--gold-light);
+  }
+
+  /* FOOTER */
+  .footer {
+    background: var(--pink-light);
+    color: var(--text-light);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.85rem;
+  }
+
+  .footer-brand {
+    font-family: 'Rubik', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .footer a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  /* SCROLL ANIMATIONS */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero-stats { flex-direction: column; gap: 20px; }
+    .card-body { padding: 20px; }
+    .price-card { padding: 35px 25px; }
+    .products-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="badge">🔥 מהדורה מוגבלת 2026</div>
+    <h1>ערכת הסוחר <span>המקצועי</span></h1>
+    <p class="hero-subtitle">כל מה שצריך כדי לסחור בצורה חכמה, מאורגנת ורווחית — בחבילה אחת</p>
+    <a href="https://paypal.me/NairaShop33" class="hero-cta">🛒 לרכישה עכשיו</a>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">6+</div>
+        <div class="stat-label">מוצרים דיגיטליים</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">159</div>
+        <div class="stat-label">עמודי ספר מסחר</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">200+</div>
+        <div class="stat-label">עיצובים להדפסה</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="section">
+  <div class="section-header reveal">
+    <div class="section-tag">✨ מה בפנים?</div>
+    <h2 class="section-title">כל מה שתקבלו בערכה</h2>
+    <p class="section-desc">ערכה מקיפה שמכסה לימוד, תכנון, תיעוד ואפילו כיף — הכל בעברית</p>
+  </div>
+
+  <div class="products-grid">
+    <!-- Product 1: eBook -->
+    <div class="product-card reveal">
+      <div class="card-icon pink-bg">📚</div>
+      <div class="card-body">
+        <h3 class="card-title">ספר מסחר מקיף — 159 עמודים</h3>
+        <p class="card-desc">מדריך מקצועי ומלא בעברית ללימוד מסחר בפורקס. מניתוח טכני ועד ניהול סיכונים, הכל מוסבר בצורה ברורה ונגישה.</p>
+        <span class="card-tag tag-pdf">PDF 📄</span>
+      </div>
+    </div>
+
+    <!-- Product 2: Planner -->
+    <div class="product-card reveal">
+      <div class="card-icon mint-bg">📋</div>
+      <div class="card-body">
+        <h3 class="card-title">פלנר שבועי לסוחר 2026</h3>
+        <p class="card-desc">פלנר מקצועי עם טבלאות מעקב שבועיות, יעדי רווח והפסד, חוקי משמעת וסיכום שבועי. כולל מעקב מצב רוח!</p>
+        <span class="card-tag tag-pdf">PDF 📄</span>
+      </div>
+    </div>
+
+    <!-- Product 3: Journal -->
+    <div class="product-card reveal">
+      <div class="card-icon gold-bg">📓</div>
+      <div class="card-body">
+        <h3 class="card-title">יומן מסחר — Trading Journal</h3>
+        <p class="card-desc">50 עמודי תיעוד מעוצבים לרישום עסקאות יומיות. כולל שדות לתאריך, זוג מטבעות, ומקום לניתוח ותובנות.</p>
+        <span class="card-tag tag-pdf">PDF 📄</span>
+      </div>
+    </div>
+
+    <!-- Product 4: Mug Prints -->
+    <div class="product-card reveal">
+      <div class="card-icon pink-bg">☕</div>
+      <div class="card-body">
+        <h3 class="card-title">50+ עיצובים לספלים</h3>
+        <p class="card-desc">עיצובים מוכנים להדפסה על ספלים! מ-"Queen of Pips" ועד "Pip Happens" — מושלם למכירה ב-POD או לשימוש אישי.</p>
+        <span class="card-tag tag-app">אפליקציה 🌐</span>
+      </div>
+    </div>
+
+    <!-- Product 5: Stickers -->
+    <div class="product-card reveal">
+      <div class="card-icon mint-bg">🎨</div>
+      <div class="card-body">
+        <h3 class="card-title">100+ מדבקות מסחר</h3>
+        <p class="card-desc">אוסף ענק של מדבקות מסחר מעוצבות! פטרנים, אינדיקטורים, הומור ומוטיבציה — על רקע לבן ומוכנות להדפסה.</p>
+        <span class="card-tag tag-app">אפליקציה 🌐</span>
+      </div>
+    </div>
+
+    <!-- Product 6: T-Shirt Prints -->
+    <div class="product-card reveal">
+      <div class="card-icon gold-bg">👕</div>
+      <div class="card-body">
+        <h3 class="card-title">50+ עיצובים לחולצות</h3>
+        <p class="card-desc">עיצובים מקצועיים מוכנים להדפסה על חולצות. מגוון קולקציות: רויאלטי, הומור, מוטיבציה ועוד. מושלם ל-POD!</p>
+        <span class="card-tag tag-app">אפליקציה 🌐</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section">
+  <div class="features-grid">
+    <div class="feature-item reveal">
+      <div class="feature-icon">🇮🇱</div>
+      <div class="feature-title">הכל בעברית</div>
+      <div class="feature-desc">תוכן מקצועי ומותאם לדוברי עברית, עם כיוון RTL מושלם</div>
+    </div>
+    <div class="feature-item reveal">
+      <div class="feature-icon">📱</div>
+      <div class="feature-title">גישה מיידית</div>
+      <div class="feature-desc">קבלו את כל הקבצים והקישורים מיד לאחר הרכישה</div>
+    </div>
+    <div class="feature-item reveal">
+      <div class="feature-icon">🖨️</div>
+      <div class="feature-title">מוכן להדפסה</div>
+      <div class="feature-desc">כל הקבצים באיכות גבוהה, מוכנים להדפסה או שימוש דיגיטלי</div>
+    </div>
+    <div class="feature-item reveal">
+      <div class="feature-icon">💰</div>
+      <div class="feature-title">הכנסה פסיבית</div>
+      <div class="feature-desc">השתמשו בעיצובים למכירה ב-POD ויצירת הכנסה נוספת</div>
+    </div>
+  </div>
+</section>
+
+<!-- PREVIEW LINKS -->
+<section class="preview-section">
+  <div class="section-header reveal">
+    <div class="section-tag">👀 הצצה</div>
+    <h2 class="section-title">צפו בתצוגה מקדימה</h2>
+  </div>
+  <div class="preview-grid">
+    <div class="preview-box reveal">
+      <div class="preview-emoji">☕</div>
+      <div class="preview-title">עיצובים לספלים</div>
+      <a href="https://support-apps.github.io/hadpasa-al-kosot/" target="_blank" class="preview-link">צפו עכשיו ←</a>
+    </div>
+    <div class="preview-box reveal">
+      <div class="preview-emoji">🎨</div>
+      <div class="preview-title">מדבקות מסחר</div>
+      <a href="https://support-apps.github.io/madbekot-mischar/" target="_blank" class="preview-link">צפו עכשיו ←</a>
+    </div>
+    <div class="preview-box reveal">
+      <div class="preview-emoji">👕</div>
+      <div class="preview-title">עיצובים לחולצות</div>
+      <a href="https://support-apps.github.io/hadpasa-al-chultsot/" target="_blank" class="preview-link">צפו עכשיו ←</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section">
+  <div class="section-header reveal">
+    <div class="section-tag">💎 מחיר מיוחד</div>
+    <h2 class="section-title">חבילה אחת, הכל בפנים</h2>
+  </div>
+  <div class="price-card reveal">
+    <div class="price-label">ערכת הסוחר המקצועי 2026</div>
+    <div class="price-amount">₪19.90</div>
+    <div class="price-original">שווי מלא: ₪120+</div>
+    <div class="price-includes">
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>ספר מסחר מקיף — 159 עמודים (PDF)</span>
+      </div>
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>פלנר שבועי לסוחר 2026 (PDF)</span>
+      </div>
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>יומן מסחר — 50 עמודים (PDF)</span>
+      </div>
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>50+ עיצובים לספלים (אפליקציה)</span>
+      </div>
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>100+ מדבקות מסחר (אפליקציה)</span>
+      </div>
+      <div class="price-item">
+        <div class="check-icon">✓</div>
+        <span>50+ עיצובים לחולצות (אפליקציה)</span>
+      </div>
+    </div>
+    <a href="https://paypal.me/NairaShop33" class="buy-btn">🛒 לרכישה דרך PayPal</a>
+    <p class="guarantee">🔒 תשלום מאובטח • קבלה מיידית</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand">Naira ✨</div>
+  <p>כל הזכויות שמורות © 2026</p>
+  <p style="margin-top: 8px;"><a href="https://paypal.me/NairaShop33">PayPal</a></p>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
